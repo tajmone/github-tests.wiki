@@ -1,6 +1,8 @@
-This page was created via GH's Web-UI, with name `page title metadata`.
-
 <!-- --- title: A Page With Custom Title -->
+This page was created via GH's Web-UI:
+
+* page name: `page title metadata`
+* filename: `page-title-metadata.md`
 
 In [Gollum's documentation](https://github.com/gollum/gollum/wiki#page-titles) we read:
 
