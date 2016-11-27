@@ -1,33 +1,31 @@
-* [Gollum Wiki: MACROS](https://github.com/gollum/gollum/wiki#macros)
+-   [Gollum Wiki: MACROS](https://github.com/gollum/gollum/wiki#macros)
 
 Testing is Gollum default macros work in GitHub Wikis: **FAILED**!
 
 Gollum macros are not rendered by GitHub.
 
-## AllPages
+AllPages
+--------
 
 Description: Prints a list of all wiki pages.
 
-```
-<<AllPages()>>
-```
+    <<AllPages()>>
 
-Let's test it:
+Let’s test it:
 
-<<AllPages()>>
+&lt;<AllPages()>&gt;
 
-TEST FAILED -- shows up as `<>`.
+TEST FAILED – shows up as `<>`.
 
-## GlobalTOC
+GlobalTOC
+---------
 
 Description: Prints a clickable TOC (all pages site wise)
 
-```
-<<GlobalTOC()>>
-```
+    <<GlobalTOC()>>
 
-Let's test it:
+Let’s test it:
 
-<<GlobalTOC()>>
+&lt;<GlobalTOC()>&gt;
 
-TEST FAILED -- shows up as `<>`.
+TEST FAILED – shows up as `<>`.
