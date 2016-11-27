@@ -1,26 +1,31 @@
-I’ve created in the wiki repo a `subfolder` sub-folder and a `subpage.md` sub-page:
+I’ve created in the wiki repo multilevel subfolders and sub-pages:
 
     /subfolder/subpage.md
+    /subfolder/subsubfolder/subsubpage.md
 
-I’ll be listing the correct way to link the page.
 
-Aslo – for the sake of experimentation – I’ll be documenting different combinations of failed ways to link to it, and the results they yeld. I’m interested in seeing how GitHub treats them…
+I’ll be listing the correct way to link pages in subfolders.
+
+Aslo – for the sake of experimentation – I’ll be documenting different combinations of failed ways to link to it, and the results they yeld. I’m interested in seeing how GitHub treats them.
 
 ------------------------------------------------------------------------
 
-The Right Way to Link
-=====================
+# The Right Way to Link
 
 The correct way to link to it is:
 
     * [subpage](subpage)
+    * [subsubpage](subsubpage)
 
 -   [subpage](subpage)
+-   [subsubpage](subsubpage)
+
 
 ------------------------------------------------------------------------
 
-Wrong But Working Linking
-=========================
+# Wrong Ways to Link
+
+## Wrong But Working
 
 This link will open in the browser the raw markdown source of the page:
 
@@ -44,8 +49,7 @@ This link will open the “create new page” page for a page named `subpage.md`
 
 ------------------------------------------------------------------------
 
-Wrong Linking
-=============
+## Wrong And Broken
 
 These produce 404 error pages:
 
@@ -59,8 +63,8 @@ These produce 404 error pages:
 
 The first one produces a 404 on `raw.githubusercontent.com`. The last two produces a 404 on `github.com`.
 
-Absolutely Wrong Linking
-========================
+
+## Absolutely Broken
 
 Links starting with double slash are totally broken, and beyond the GitHub.com domain:
 
