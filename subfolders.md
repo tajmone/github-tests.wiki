@@ -3,6 +3,12 @@ I’ve created in the wiki repo multilevel subfolders and sub-pages:
     /subfolder/subpage.md
     /subfolder/subsubfolder/subsubpage.md
 
+Both pages can be viewed corretly, and they are listed in the __Pages__ dropdown menu.
+
+* Their physical path doesn't affect their logical path -- only the page name counts and shows up in the Wiki.
+* Because of the above: page names must be unique or they will conflict (can't have pages with same name in different folders)
+* Pages in subfolders will display in the Sidebar the contents of the `_Sidebar.*` present in their folder (or its parent folder if none is found, and so on)
+
 
 I’ll be listing the correct way to link pages in subfolders.
 
