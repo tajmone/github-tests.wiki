@@ -55,3 +55,15 @@ TEXT
 </div>
 
 FAILED AGAIN! It looks like Primer-CSS's alerts aren't accessible from markdown previews.
+
+-----------
+
+# Task Lists
+
+Testing nested task-lists
+
+- [x] Item
+- [ ] Item
+    - [ ] SubItem
+    - [x] SubItem
+- [x] Item
