@@ -1,4 +1,4 @@
-<!-- --- title: A Page With Custom Title -->
+<!-- title: A Page With Custom Title -->
 This page was created via GH’s Web-UI:
 
 -   page name: `page title metadata`
@@ -31,3 +31,4 @@ I’ve added at the very beginnin of this Page’s source:
     <!-- --- title: A Page With Custom Title -->
 
 but the Page title didn’t change!
+
