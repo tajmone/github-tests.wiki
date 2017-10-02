@@ -39,7 +39,4 @@ I've also tried with:
 
 ... but to no avail!
 
-Page Title Metadata via GH WebUI
---------------------------------
 
-Since I first experimented with this page, GitHub introduced a **page title metadata** input control, right on top of the editing page. After editing the page title metadata to `MY CUTOM TITLE VIA METADATA` and saving the page, GitHub actually *changed the page filename*!
