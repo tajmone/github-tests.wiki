@@ -1,0 +1,87 @@
+= GitHub AsciiDoc Preview Tests
+Tristano Ajmone <tajmone@gmail.com>
+v1, 2019-01-26
+:lang: en
+// TOC Settings:
+:toclevels: 5
+// GitLab setting to show TOC after Preamble
+:toc: macro
+// TOC ... HTML Backend Hack to show TOC on the Left
+ifdef::backend-html5[]
+:toc: left
+endif::[]
+// TOC ... GitHub Hack to show TOC after Preamble (required)
+ifdef::env-github[]
+:toc: macro
+endif::[]
+// Sections Numbering:
+:sectnums!:
+:sectnumlevels: 2
+// Cross References:
+:xrefstyle: short
+:section-refsig: Sect.
+// Misc Settings:
+:experimental: true
+:icons: font
+:linkattrs: true
+:reproducible: true
+:sectanchors:
+// GitHub Settings for Admonitions Icons:
+ifdef::env-github[]
+:caution-caption: :fire:
+:important-caption: :heavy_exclamation_mark:
+:note-caption: :information_source:
+:tip-caption: :bulb:
+:warning-caption: :warning:
+endif::[]
+
+// *****************************************************************************
+// *                                                                           *
+// *                            Document Preamble                              *
+// *                                                                           *
+// *****************************************************************************
+
+This document contains some conditional statements to hack the GitHub preview, without compromising the HTML backend during conversion:
+
+* Enable Admonitions font icons via emojii.
+* Place TOC after Preamble via `toc::[]` macro.
+
+// >>> GitLab/GitHub hacks to ensure TOC is shown after Preamble: >>>>>>>>>>>>>>
+ifndef::backend-html5[]
+'''
+toc::[]
+'''
+endif::[]
+ifdef::env-github[]
+'''
+toc::[]
+'''
+endif::[]
+// <<< GitHub/GitLab hacks <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+== Example Blocks
+
+I've noticed that in GitHub previews of AsciiDoc files Example blocks are not styled as expected, so I wanted to test various syntax approaches...
+
+But it looks like GitHub doesn't style example blocks at all.
+
+=== Delimiters Only
+
+================================================================================
+This is an example block with enclosing delimiters only (`====`).
+================================================================================
+
+=== Block Name Only
+
+[example]
+This is an example block with a only a block name (`[example]`), no delimiters.
+
+=== Delimiters and Block Name
+
+[example]
+================================================================================
+This is an example block with both a block name (`[example]`) and enclosing delimiters (`====`).
+================================================================================
+
+
+// EOF //
